@@ -2,8 +2,12 @@
 
 https://gist.github.com/koriym/4becf500d1b71950668f
 
-## PhpStormプラグイン
+## PhpStorm Plugin
 
  * [BEAR.Sunday](https://plugins.jetbrains.com/plugin/8030?pr=phpStorm)
  * [PHP Annotation](https://plugins.jetbrains.com/plugin/7320)
  * [Database navigator](https://plugins.jetbrains.com/plugin/1800?pr=phpStorm)
+
+## Tools
+
+　* [SequelPro](http://www.sequelpro.com/)
