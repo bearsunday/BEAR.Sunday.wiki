@@ -1,3 +1,3 @@
-# Welcome to the BEAR.Sunday wiki
+BEAR.Sunday wiki
 
 * [OSX Setup](Setup)
