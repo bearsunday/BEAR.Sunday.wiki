@@ -1,23 +1,16 @@
 ```
 $ composer dump
 
-Requests per second:    349.08 [#/sec] (mean)
-Requests per second:    354.49 [#/sec] (mean)
-
-$ composer dump -o
-
-Requests per second:    331.51 [#/sec] (mean)
-Requests per second:    336.60 [#/sec] (mean)
+Requests per second:    449.94 [#/sec] (mean)
+Requests per second:    453.24 [#/sec] (mean)
+Requests per second:    445.73 [#/sec] (mean)
 
 $ composer dump -o --apcu
 
-Requests per second:    335.80 [#/sec] (mean)
-Requests per second:    339.86 [#/sec] (mean)
+Requests per second:    450.93 [#/sec] (mean)
+Requests per second:    440.79 [#/sec] (mean)
+Requests per second:    449.79 [#/sec] (mean)
 
-$ composer dump -a
-
-Requests per second:    341.51 [#/sec] (mean)
-Requests per second:    342.86 [#/sec] (mean)
 ```
 
 2017 iMac(3.8 GHz i5)付属のapacheでab -n 10 -t 10で測定
