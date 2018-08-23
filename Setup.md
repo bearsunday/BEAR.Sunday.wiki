@@ -1,4 +1,4 @@
-## OSX PHP環境構築メモ
+## OSX PHP環境構築例
 
 https://gist.github.com/koriym/4becf500d1b71950668f
 
